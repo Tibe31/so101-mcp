@@ -12,6 +12,12 @@ An [MCP](https://modelcontextprotocol.io) server that lets an AI assistant in an
 
 Not affiliated with Hugging Face, TheRobotStudio, Anthropic or Cursor.
 
+## How this project started
+
+I trained an Action Chunking Transformer (ACT) policy with LeRobot on about 50 demonstration episodes. On my physical SO-ARM101, the policy picked up a 3D-printed block and placed it in a cardboard box.
+
+That experiment led me to build this MCP server for the same arm. The server sends joint and gripper commands through LeRobot without loading the ACT policy. The GIF above shows MCP gripper control.
+
 ## Tools
 
 | Tool | What it does |
